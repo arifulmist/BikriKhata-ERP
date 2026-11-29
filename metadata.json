@@ -1,0 +1,6 @@
+{
+  "name": "BikriKhata ERP — Bangladesh Offline-First POS & ERP",
+  "description": "Production-grade, offline-first bilingual (Bangla & English) POS and ERP platform tailored for the Bangladesh retail, supershop, pharmacy, and wholesale market.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
